@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Street 88 - Tailwind</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-gray-100">
+  <header>
+    <div class="bg-gray-800 text-gray-300">
+      <div class="container mx-auto px-4 flex justify-between items-center py-3">
+        <div class="bg-green-600 text-white font-bold px-3 py-1 rounded">STREET 88</div>
+        <div class="text-sm">Доставка · Сотрудничество · Вакансии</div>
+      </div>
+    </div>
+
+    <nav class="border-t border-gray-800">
+      <div class="container mx-auto px-4 flex justify-between items-center py-4">
+        <ul class="flex space-x-6 text-sm">
+          <li class="bg-green-500 text-green-900 font-bold px-3 py-1 rounded">Главная</li>
+          <li class="hover:text-white cursor-pointer">Корзина</li>
+          <li class="hover:text-white cursor-pointer">Меню</li>
+          <li class="hover:text-white cursor-pointer">О нас</li>
+          <li class="hover:text-white cursor-pointer">Контакты</li>
+        </ul>
+        <div class="bg-green-600 text-white px-3 py-2 rounded text-sm">+998 99 878 17 31</div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="relative bg-cover bg-center bg-no-repeat" style="background-image:url('https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1400&q=80'); min-height:520px;">
+      <div class="absolute inset-0 bg-black/70"></div>
+      <div class="container mx-auto px-4 py-28 relative z-10">
+        <p class="text-sm uppercase tracking-[0.3em] text-green-300 mb-3">Большой гамбургер</p>
+        <h1 class="text-5xl md:text-6xl font-extrabold text-green-400 leading-tight">Большой гамбургер</h1>
+        <p class="text-xl text-green-200 mt-3">Говядина</p>
+        <p class="text-gray-200 max-w-3xl mt-6 leading-8">Свежая хрустящая булочка, лист салата и действующий бургерный соус — большая котлета, собранная майонезом и кетчупом. Таков классический портрет гамбургера, наиболее распространённый «быстрый» еды в США, от употребления которой ежедневно на больничных койках оказываются десятки тысяч американцев.</p>
+        <div class="mt-8 flex flex-col sm:flex-row sm:items-center sm:space-x-4 gap-4">
+          <div class="bg-green-500 text-green-950 font-bold px-6 py-4 rounded-lg text-lg">14 500</div>
+          <a href="#menu" class="inline-flex items-center justify-center bg-green-700 hover:bg-green-600 text-white px-7 py-4 rounded-lg font-semibold transition">Просмотреть</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="container mx-auto px-4 py-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        <div class="flex flex-col items-center justify-center bg-gradient-to-b from-green-600 to-green-500 text-white p-6 rounded-lg">
+          <div class="text-4xl mb-3">🛒</div>
+          <h3 class="font-bold">Мясная лавка</h3>
+          <p class="text-sm text-gray-100 mt-2">Lorem ipsum dolor sit amet, <br> consectetur adipiscing elit ut aliquam, <br> purus sit amet luctus venenatis, lectus <br> magna fringilla urna, porttitor.</p>
+        </div>
+
+        <div class="bg-gray-800 rounded-lg overflow-hidden shadow">
+          <img src="/img/736751561017bc3de0432489d098dca9d70380ac.jpg" alt="burger" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold">Мясная лавка</h3>
+            <p class="text-sm text-gray-400 mt-2">Lorem ipsum dolor sit amet, <br> consectetur adipiscing elit ut aliquam, <br> purus sit amet luctus venenatis, lectus <br> magna fringilla urna, porttitor</p>
+          </div>
+        </div>
+
+        <div class="bg-gray-800 rounded-lg overflow-hidden shadow">
+          <img src="/img/736751561017bc3de0432489d098dca9d70380ac.jpg" alt="burger" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold">Мясная лавка</h3>
+            <p class="text-sm text-gray-400 mt-2">Lorem ipsum dolor sit amet, <br> consectetur adipiscing elit ut aliquam, <br> purus sit amet luctus venenatis, lectus <br> magna fringilla urna, porttitor</p>
+          </div>
+        </div>
+
+        <div class="bg-gray-800 rounded-lg overflow-hidden shadow">
+          <img src="/img/736751561017bc3de0432489d098dca9d70380ac.jpg" alt="burger" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold">Мясная лавка</h3>
+            <p class="text-sm text-gray-400 mt-2">Lorem ipsum dolor sit amet, <br> consectetur adipiscing elit ut aliquam, <br> purus sit amet luctus venenatis, lectus <br> magna fringilla urna, porttitor</p>
+          </div>
+        </div>
+
+        <div class="bg-gray-800 rounded-lg overflow-hidden shadow">
+          <img src="/img/736751561017bc3de0432489d098dca9d70380ac.jpg" alt="burger" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold">Мясная лавка</h3>
+            <p class="text-sm text-gray-400 mt-2">Lorem ipsum dolor sit amet, <br> consectetur adipiscing elit ut aliquam, <br> purus sit amet luctus venenatis, lectus <br> magna fringilla urna, porttitor</p>
+          </div>
+        </div>
+
+        <div class="bg-gray-800 rounded-lg overflow-hidden shadow">
+          <img src="/img/736751561017bc3de0432489d098dca9d70380ac.jpg" alt="burger" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold">Мясная лавка</h3>
+            <p class="text-sm text-gray-400 mt-2">Lorem ipsum dolor sit amet, <br> consectetur adipiscing elit ut aliquam, <br> purus sit amet luctus venenatis, lectus <br> magna fringilla urna, porttitor</p>
+          </div>
+        </div>
+
+        <div class="bg-gray-800 rounded-lg overflow-hidden shadow">
+          <img src="/img/736751561017bc3de0432489d098dca9d70380ac.jpg" alt="burger" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold">Мясная лавка</h3>
+            <p class="text-sm text-gray-400 mt-2">Lorem ipsum dolor sit amet, <br> consectetur adipiscing elit ut aliquam, <br> purus sit amet luctus venenatis, lectus <br> magna fringilla urna, porttitor</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="bg-white text-gray-900 py-12">
+      <div class="container mx-auto px-4">
+        <h2 class="text-2xl text-center text-green-600 font-bold mb-6">ФИЛИАЛЫ</h2>
+        <div class="h-56 bg-gray-200 rounded flex items-center justify-center text-gray-600"><img src="/img/12994fc2aa49831446571ed2bd4e4fb45ec2383d.png" alt=""></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-gradient-to-b from-gray-800 to-black text-green-100 py-8">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="bg-green-600 text-white px-3 py-2 rounded font-bold">STREET 88</div>
+      <div class="text-sm">Меню · О нас · Контакты</div>
+      <div class="font-semibold">+998 87 311 83 71</div>
+    </div>
+    <div class="text-center text-sm text-gray-400 mt-4">Сайт разработан в учебных целях</div>
+  </footer>
+</body>
+</html>
